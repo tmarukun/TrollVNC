@@ -74,7 +74,7 @@ jobs:
 
     strategy:
       matrix:
-scheme: ["bootstrap"]
+        scheme: ["bootstrap"]
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
